@@ -1,0 +1,24 @@
+{
+  "name": "wordstar-tuition-interface",
+  "version": "2.0.0",
+  "description": "A retro WordStar text editor with interactive tuition interface",
+  "main": "index.html",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "text-editor",
+    "wordstar",
+    "retro",
+    "tuition",
+    "tutorial",
+    "educational"
+  ],
+  "author": "Claude Code",
+  "license": "MIT",
+  "engines": {
+    "node": "14.0.0"
+  }
+}
