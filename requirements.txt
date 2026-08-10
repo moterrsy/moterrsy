@@ -1,0 +1,11 @@
+textual>=0.40.0
+azure-identity>=1.14.0
+msgraph-core>=1.0.0
+click>=8.0.0
+aiohttp>=3.8.0
+html2text>=2020.1.16
+email-validator>=2.0.0
+aiosqlite>=0.18.0
+python-dotenv>=0.20.0
+requests>=2.31.0
+pytz>=2023.3
